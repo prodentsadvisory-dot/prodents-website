@@ -108,8 +108,7 @@ document.addEventListener('DOMContentLoaded', () => {
             </div>
 
             <div class="relative z-10 pt-4 mt-5 border-t border-slate-200/80 group-hover:border-[#60a5fa]/20 flex items-center justify-between text-[11px] font-bold uppercase tracking-widest text-[#2563eb] group-hover:text-[#60a5fa] transition-colors">
-                <span>Explore</span>
-                <i data-lucide="arrow-right" class="w-3.5 h-3.5 transform group-hover:translate-x-1 transition-transform duration-300"></i>
+               
             </div>
         </a>
     `).join('');
