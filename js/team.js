@@ -34,9 +34,9 @@ const prodentsTeam = [
         // specialty: "Technology Transformation & Delivery",
         bio: "A strategic business development professional with expertise in market expansion, client relationship management, strategic partnerships, and identifying growth opportunities to drive organisational success.",
         photo: "images/sanoob.jpeg",
-        initials: "RK",
+        initials: "SN",
         socials: {
-            linkedin: "https://linkedin.com",
+            linkedin: "https://www.linkedin.com/in/sanoob-sajeer-003402318/",
             
             email: "mailto:rohan@prodents.com"
         }
