@@ -163,7 +163,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const mobilePracticeSublinks = navPractices.map(p => {
         const isCurrentPractice = currentPage === p.href;
         return `
-            <a href="${p.href}" class="flex items-center gap-2.5 px-3 py-2 rounded-lg text-xs transition-colors ${isCurrentPractice ? 'bg-[#2563eb] text-white font-bold' : 'text-slate-600 hover:bg-slate-100 font-medium'}">
+            <a href="${p.href || '#'}" onclick="${p.href ? '' : 'return false;'}" class="flex items-center gap-2.5 px-3 py-2 rounded-lg text-xs transition-colors ${isCurrentPractice ? 'bg-[#2563eb] text-white font-bold' : 'text-slate-600 hover:bg-slate-100 font-medium'}">
                 <span class="text-[10px] font-bold ${isCurrentPractice ? 'text-blue-200' : 'text-[#2563eb]'}">${p.num}</span>
                 <span class="truncate">${p.short}</span>
             </a>
