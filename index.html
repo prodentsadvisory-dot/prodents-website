@@ -46,20 +46,17 @@
 
             <!-- Right Column: Glowing Animated Infinity -->
        <!-- Right Column: Animated Infinity -->
-    <div class="lg:col-span-6 flex items-center justify-center">
+   <div class="lg:col-span-6 flex items-center justify-center">
   <svg viewBox="0 0 600 240" class="w-full max-w-[520px] overflow-visible">
-    <path
-      class="inf-ticker"
-      pathLength="100"
-      fill="none"
-      stroke="#60a5fa"
-      stroke-width="10"
-      stroke-linecap="round"
-      d="M300,120 C370,35 530,35 530,120 C530,205 370,205 300,120 C230,35 70,35 70,120 C70,205 230,205 300,120"
-    />
+    <path id="infOrbitPath" fill="none" stroke="#60a5fa" stroke-opacity="0.22" stroke-width="4"
+      d="M300,120 C370,35 530,35 530,120 C530,205 370,205 300,120 C230,35 70,35 70,120 C70,205 230,205 300,120" />
+    <circle r="9" fill="#e0f2fe" style="filter: drop-shadow(0 0 12px #60a5fa);">
+      <animateMotion dur="3.5s" repeatCount="indefinite" rotate="auto">
+        <mpath href="#infOrbitPath" />
+      </animateMotion>
+    </circle>
   </svg>
 </div>
-
         </div>
     </div>
 </section>
