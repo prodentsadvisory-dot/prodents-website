@@ -1,21 +1,11 @@
-/* Continuous flowing light animation for the infinity loop */
-.infinity-flow {
-    stroke-dasharray: 280 760;
-    animation: flowInfinity 4.5s linear infinite;
+@keyframes breathe {
+    0%, 100% { transform: translateY(0) scale(1); }
+    50% { transform: translateY(-10px) scale(1.03); }
 }
-
-.infinity-flow-fast {
-    stroke-dasharray: 120 920;
-    animation: flowInfinity 4.5s linear infinite;
-}
-
-@keyframes flowInfinity {
-    0% {
-        stroke-dashoffset: 1040;
-    }
-    100% {
-        stroke-dashoffset: 0;
-    }
+.animate-breathe { animation: breathe 5s ease-in-out infinite; }
+.inf-shimmer {
+    stroke-dasharray: 180 940;
+    animation: dashFlow 3.2s linear infinite;
 }
 
 
