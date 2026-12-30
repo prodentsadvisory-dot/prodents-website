@@ -1,5 +1,8 @@
 // 1. Auto-load Fonts, CSS, and Icons into <head>
 document.head.insertAdjacentHTML('beforeend', `
+   <link rel="icon" type="image/png" href="images/logo-tran.png">
+    <link rel="shortcut icon" href="images/logo-tran.png">
+    <link rel="apple-touch-icon" href="images/logo-tran.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,700;0,800;1,400;1,500&display=swap" rel="stylesheet">
