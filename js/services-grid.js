@@ -4,7 +4,7 @@ const prodentsServices = [
         title: "Business & Management Consulting",
         icon: "briefcase",
         desc: "Business planning, operational improvement and strategic decision support.",
-        href: "business-management.html"
+        //href: "business-management.html"
     },
     {
         num: "02",
