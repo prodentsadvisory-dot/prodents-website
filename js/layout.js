@@ -207,9 +207,10 @@ document.addEventListener('DOMContentLoaded', () => {
     <header class="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200/80 shadow-sm">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex items-center justify-between h-20">
-                <a href="index.html" class="font-display font-extrabold text-2xl tracking-wide text-[#0a1930]">
-                    Prodents<span class="text-[#2563eb]">.</span>
-                </a>
+                <a href="index.html" class="flex items-center gap-3 font-display font-extrabold text-2xl tracking-wide text-white">
+                    <img src="images/logo.png" alt="Prodents Logo" class="h-9 w-auto object-contain">
+                  
+                  </a>
                 <nav class="hidden md:flex items-center gap-8 ml-auto">
                     ${desktopLinks}
                 </nav>
@@ -247,8 +248,8 @@ document.addEventListener('DOMContentLoaded', () => {
                 <!-- Left Brand Column -->
                 <div class="lg:col-span-4 space-y-5">
                   <a href="index.html" class="flex items-center gap-3 font-display font-extrabold text-2xl tracking-wide text-white">
-                    <img src="images/logo.jpeg" alt="Prodents Logo" class="h-9 w-auto object-contain">
-                    <span>Prodents<span class="text-[#60a5fa]">.</span></span>
+                    <img src="images/logo.png" alt="Prodents Logo" class="h-9 w-auto object-contain">
+                  
                   </a>
                     <p class="text-sm text-slate-400 leading-relaxed max-w-sm">Data-driven strategic advisory for global enterprises, private equity leaders, and executive boards navigating complex market transformations.</p>
                     <div class="flex items-center gap-3 pt-2">
