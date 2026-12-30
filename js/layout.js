@@ -69,7 +69,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const megaMenuItemsHTML = navPractices.map(p => {
         const isCurrentPractice = currentPage === p.href;
         return `
-            <a href="${p.href}"
+            <a href="${p.href || '#'}" onclick="${p.href ? '' : 'return false;'}"
                data-preview-num="${p.num}"
                data-preview-title="${p.title}"
                data-preview-desc="${p.desc}"
