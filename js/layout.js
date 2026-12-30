@@ -208,8 +208,8 @@ document.addEventListener('DOMContentLoaded', () => {
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex items-center justify-between h-20">
                
-                  <a href="index.html" class="flex items-center gap-3 shrink-0 overflow-visible">
-    <img src="images/logo-tran.png" alt="Prodents Logo" class="h-9 w-auto object-contain origin-left scale-125 transition-transform duration-300">
+                 <a href="index.html" class="flex items-center shrink-0">
+    <img src="images/logo-tran.png" alt="Prodents Logo" class="h-14 sm:h-16 md:h-[72px] w-auto object-contain">
 </a>
                 <nav class="hidden md:flex items-center gap-8 ml-auto">
                     ${desktopLinks}
