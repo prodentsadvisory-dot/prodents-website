@@ -61,7 +61,7 @@ document.addEventListener('DOMContentLoaded', () => {
         { label: 'Home', href: 'index.html' },
         { label: 'About', href: 'about.html' },
         { label: 'Services', hasMegaMenu: true },
-        { label: 'Insights', href: 'insights.html' },
+        //{ label: 'Insights', href: 'insights.html' },
         { label: 'Contact', href: 'contact.html' }
     ];
 
