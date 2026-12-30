@@ -207,10 +207,10 @@ document.addEventListener('DOMContentLoaded', () => {
     <header class="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200/80 shadow-sm">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex items-center justify-between h-20">
-                <a href="index.html" class="flex items-center gap-3 font-display font-extrabold text-2xl tracking-wide text-white">
-                    <img src="images/logo-tran.png" alt="Prodents Logo" class="h-9 w-auto object-contain">
-                  
-                  </a>
+               
+                  <a href="index.html" class="flex items-center gap-3 shrink-0 overflow-visible">
+    <img src="images/logo-tran.png" alt="Prodents Logo" class="h-9 w-auto object-contain origin-left scale-125 transition-transform duration-300">
+</a>
                 <nav class="hidden md:flex items-center gap-8 ml-auto">
                     ${desktopLinks}
                 </nav>
