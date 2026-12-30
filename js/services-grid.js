@@ -3,8 +3,8 @@ const prodentsServices = [
         num: "01",
         title: "Organisational Analysis",
         icon: "briefcase",
-        desc: "A structured study of structure, roles, processes and gaps, giving leadership a clear picture of what to fix first.",
-        href: "business-management.html"
+        desc: "A structured study of structure, roles, processes and gaps, giving leadership a clear picture of what to fix first."
+        
     },
     {
         num: "02",
