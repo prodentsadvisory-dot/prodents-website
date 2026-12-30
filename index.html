@@ -96,73 +96,33 @@
                     <!-- Right Column: Glowing Animated Infinity -->
 <div class="lg:col-span-6 relative flex items-center justify-center">
     <div class="relative w-full max-w-[540px] aspect-square flex items-center justify-center">
-        
-        <!-- Soft Ambient Background Glow -->
-        <div class="absolute w-72 h-72 bg-[#60a5fa]/15 rounded-full blur-[90px] pointer-events-none"></div>
-
-        <!-- Infinity Graphic -->
-        <div class="relative w-full h-full flex items-center justify-center p-4 sm:p-8">
-            <svg viewBox="0 0 600 320" class="w-full h-auto overflow-visible drop-shadow-[0_0_25px_rgba(96,165,250,0.25)]">
+        <div class="relative w-[90%] aspect-[2/1] animate-breathe">
+            <svg viewBox="0 0 600 300" class="w-full h-full overflow-visible">
                 <defs>
-                    <!-- Core Gradient -->
-                    <linearGradient id="infinityGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-                        <stop offset="0%" stop-color="#1e437a" />
-                        <stop offset="25%" stop-color="#3b82f6" />
-                        <stop offset="50%" stop-color="#93c5fd" />
-                        <stop offset="75%" stop-color="#3b82f6" />
-                        <stop offset="100%" stop-color="#1e437a" />
+                    <linearGradient id="liquidGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#60a5fa">
+                            <animate attributeName="stop-color" values="#60a5fa;#818cf8;#38bdf8;#60a5fa" dur="6s" repeatCount="indefinite" />
+                        </stop>
+                        <stop offset="100%" stop-color="#1e437a">
+                            <animate attributeName="stop-color" values="#1e437a;#3b82f6;#0ea5e9;#1e437a" dur="6s" repeatCount="indefinite" />
+                        </stop>
                     </linearGradient>
-
-                    <!-- Soft Blur Filter for Glow -->
-                    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
-                        <feGaussianBlur stdDeviation="8" result="blur" />
-                        <feComposite in="SourceGraphic" in2="blur" operator="over" />
+                    <filter id="softGlow">
+                        <feGaussianBlur stdDeviation="12" result="blur"/>
+                        <feMerge>
+                            <feMergeNode in="blur"/>
+                            <feMergeNode in="SourceGraphic"/>
+                        </feMerge>
                     </filter>
                 </defs>
-
-                <!-- Faint Outer Track -->
-                <path 
-                    d="M300,160 C350,80 480,80 480,160 C480,240 350,240 300,160 C250,80 120,80 120,160 C120,240 250,240 300,160 Z"
-                    fill="none" 
-                    stroke="#60a5fa" 
-                    stroke-width="26" 
-                    stroke-opacity="0.08"
-                    stroke-linecap="round"
-                />
-
-                <!-- Main Base Ribbon -->
-                <path 
-                    d="M300,160 C350,80 480,80 480,160 C480,240 350,240 300,160 C250,80 120,80 120,160 C120,240 250,240 300,160 Z"
-                    fill="none" 
-                    stroke="url(#infinityGrad)" 
-                    stroke-width="14" 
-                    stroke-opacity="0.35"
-                    stroke-linecap="round"
-                />
-
-                <!-- Animated Energy Pulse (Flowing Light) -->
-                <path 
-                    class="infinity-flow"
-                    d="M300,160 C350,80 480,80 480,160 C480,240 350,240 300,160 C250,80 120,80 120,160 C120,240 250,240 300,160 Z"
-                    fill="none" 
-                    stroke="#60a5fa" 
-                    stroke-width="8" 
-                    stroke-linecap="round"
-                    filter="url(#glow)"
-                />
-
-                <!-- Thin Inner Crisp Highlight -->
-                <path 
-                    class="infinity-flow-fast"
-                    d="M300,160 C350,80 480,80 480,160 C480,240 350,240 300,160 C250,80 120,80 120,160 C120,240 250,240 300,160 Z"
-                    fill="none" 
-                    stroke="#e0f2fe" 
-                    stroke-width="2.5" 
-                    stroke-linecap="round"
-                />
+                <path d="M300,150 C360,40 520,40 520,150 C520,260 360,260 300,150 C240,40 80,40 80,150 C80,260 240,260 300,150 Z"
+                      fill="none" stroke="url(#liquidGrad)" stroke-width="26" stroke-linecap="round" filter="url(#softGlow)" />
+                <path d="M300,150 C360,40 520,40 520,150 C520,260 360,260 300,150 C240,40 80,40 80,150 C80,260 240,260 300,150 Z"
+                      fill="none" stroke="#e0f2fe" stroke-width="4" stroke-opacity="0.7" stroke-linecap="round" class="inf-shimmer"/>
             </svg>
         </div>
-
+    </div>
+</div>
         <!-- Floating Card 1 (Top Right) -->
         <div class="absolute top-12 right-2 sm:right-6 bg-[#0d203d]/85 backdrop-blur-md border border-[#60a5fa]/20 rounded-2xl px-4 py-3.5 shadow-2xl flex items-center gap-3.5 z-20 animate-float-slow">
             <div class="w-10 h-10 rounded-xl bg-[#1e437a]/60 border border-[#60a5fa]/30 flex items-center justify-center text-[#60a5fa] shrink-0">
