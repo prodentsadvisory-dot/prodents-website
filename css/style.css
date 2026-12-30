@@ -1,12 +1,14 @@
-@keyframes infBeam {
-    from { stroke-dashoffset: 0; }
-    to { stroke-dashoffset: -1000; }
-}
-.inf-comet {
-    stroke-dasharray: 140 860;
-    animation: infBeam 3.4s linear infinite;
+.inf-draw {
+  stroke-dasharray: 100;
+  stroke-dashoffset: 100;
+  animation: drawInfinity 2.8s ease-in-out infinite alternate;
 }
 
+@keyframes drawInfinity {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
 .hero-navy-bg {
     background-color: #060f1e;
     background-image: 
