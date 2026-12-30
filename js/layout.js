@@ -126,10 +126,7 @@ document.addEventListener('DOMContentLoaded', () => {
                                     </div>
 
                                     <div class="relative z-10 pt-6 mt-6 border-t border-[#60a5fa]/20 flex items-center justify-between">
-                                        <a id="mega-preview-link" href="business-management.html" class="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-widest text-[#93c5fd] hover:text-white transition-colors">
-                                            <span>View Servicescdsdc</span>
-                                            <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
-                                        </a>
+                                        
                                     </div>
                                 </div>
 
