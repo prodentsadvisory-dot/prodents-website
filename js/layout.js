@@ -247,7 +247,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 <!-- Left Brand Column -->
                 <div class="lg:col-span-4 space-y-5">
                   <a href="index.html" class="flex items-center gap-3 font-display font-extrabold text-2xl tracking-wide text-white">
-                    <img src="images/logo.png" alt="Prodents Logo" class="h-9 w-auto object-contain">
+                    <img src="images/logo.jpeg" alt="Prodents Logo" class="h-9 w-auto object-contain">
                     <span>Prodents<span class="text-[#60a5fa]">.</span></span>
                   </a>
                     <p class="text-sm text-slate-400 leading-relaxed max-w-sm">Data-driven strategic advisory for global enterprises, private equity leaders, and executive boards navigating complex market transformations.</p>
