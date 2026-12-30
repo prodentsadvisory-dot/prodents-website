@@ -39,16 +39,16 @@ tailwind.config = {
 
 // 3. All 10 Advisory Practices for Mega-Menu & Active Route Detection
 const navPractices = [
-    { num: '01', title: 'Business & Management Consulting', short: 'Business & Management', icon: 'briefcase', desc: 'Business planning, operational improvement and strategic decision support.'},
-    { num: '02', title: 'Marketing & Brand Strategy', short: 'Marketing & Brand', icon: 'megaphone', desc: 'Market positioning, brand development and customer-centred growth planning.', href: 'marketing-brand.html' },
-    { num: '03', title: 'Research & Market Intelligence', short: 'Research & Intelligence', icon: 'search', desc: 'Market studies, research design and evidence-led business insights.', href: 'research-intelligence.html' },
-    { num: '04', title: 'Startup & Entrepreneurship Advisory', short: 'Startup & Entrepreneurship', icon: 'rocket', desc: 'Business model development, opportunity assessment and go-to-market planning.', href: 'startup-advisory.html' },
-    { num: '05', title: 'Training & Development', short: 'Training & Development', icon: 'award', desc: 'Workshops, learning programmes and professional capability building.', href: 'training-development.html' },
-    { num: '06', title: 'Project Management Consulting', short: 'Project Management', icon: 'kanban', desc: 'Project planning, tracking, coordination and delivery improvement.', href: 'project-management.html' },
-    { num: '07', title: 'Technology & Digital Transformation', short: 'Technology & Digital', icon: 'cpu', desc: 'Digital opportunity mapping, process redesign and technology adoption planning.', href: 'technology-transformation.html' },
-    { num: '08', title: 'HR & Organisational Consulting', short: 'HR & Organisational', icon: 'users', desc: 'People processes, organisational effectiveness and talent development support.', href: 'hr-organisational.html' },
-    { num: '09', title: 'Financial Advisory', short: 'Financial Advisory', icon: 'landmark', desc: 'Financial planning support, business analysis and performance insights.', href: 'financial-advisory.html' },
-    { num: '10', title: 'Education & Academic Consulting', short: 'Education & Academic', icon: 'graduation-cap', desc: 'Academic projects, institutional development and research support.', href: 'education-academic.html' }
+    { num: '01', title: 'Organisational Analysis', short: 'Organisational Analysis', icon: 'briefcase', desc: 'A structured study of structure, roles, processes and gaps, giving leadership a clear picture of what to fix first.' },
+    { num: '02', title: 'Market Research and Competitor Intelligence', short: 'Research & Intelligence', icon: 'megaphone', desc: 'Evidence-based market studies, competitor benchmarking and market intelligence to guide positioning, pricing and expansion.' },
+    { num: '03', title: 'Branding Strategy', short: 'Branding Strategy', icon: 'search', desc: 'Brand positioning, identity and messaging that make a business recognisable and trusted in its market.' },
+    { num: '04', title: 'Physical, Digital and Phygital Marketing', short: 'Phygital Marketing', icon: 'rocket', desc: 'On-ground campaigns, performance-driven digital marketing and integrated phygital experiences that generate leads and grow sales.' },
+    { num: '05', title: 'Financial Advisory', short: 'Financial Advisory', icon: 'award', desc: 'Practical guidance on costing, budgeting, cash flow and funding decisions for sound financial health.' },
+    { num: '06', title: 'Technology and Digital Transformation', short: 'Technology & Digital', icon: 'kanban', desc: 'Right-sized digital tools, MIS and process automation that modernise operations without overwhelming the team.' },
+    { num: '07', title: 'HR Strategy and Performance Management', short: 'HR & Performance', icon: 'cpu', desc: 'Workforce planning, role design, HR policies and fair appraisal systems that attract, reward and retain talent.' },
+    { num: '08', title: 'Training, Development and Mentoring', short: 'Training & Mentoring', icon: 'users', desc: 'Skill-building programmes and one-to-one corporate mentoring that grow capability from the shop floor to leadership.' },
+    { num: '09', title: 'Project Management', short: 'Project Management', icon: 'landmark', desc: 'Planning, execution and tracking of business initiatives so they are delivered on time and within scope.' },
+    { num: '10', title: 'Academic Guidance', short: 'Academic Guidance', icon: 'graduation-cap', desc: 'Guidance for students and institutions on projects, case studies and industry exposure that connect learning to real business.' }
 ];
 
 // 4. Auto-insert Header and Footer when the page loads
