@@ -10,7 +10,7 @@ const prodentsServices = [
         num: "02",
         title: "Market Research and Competitor Intelligence",
         icon: "megaphone",
-        desc: "Evidence-based market studies, competitor benchmarking and market intelligence to guide positioning, pricing and expansion..",
+        desc: "Evidence-based market studies, competitor benchmarking and market intelligence to guide positioning, pricing and expansion.",
         href: "marketing-brand.html"
     },
     {
@@ -24,7 +24,7 @@ const prodentsServices = [
         num: "04",
         title: "Physical, Digital and Phygital Marketing",
         icon: "rocket",
-        desc: "On-ground campaigns, performance-driven digital marketing and integrated phygital experiences that generate leads and grow sales..",
+        desc: "On-ground campaigns, performance-driven digital marketing and integrated phygital experiences that generate leads and grow sales.",
         href: "startup-advisory.html"
     },
     {
@@ -38,7 +38,7 @@ const prodentsServices = [
         num: "06",
         title: "Technology and Digital Transformation",
         icon: "kanban",
-        desc: "Right-sized digital tools, MIS and process automation that modernise operations without overwhelming the team..",
+        desc: "Right-sized digital tools, MIS and process automation that modernise operations without overwhelming the team.",
         href: "project-management.html"
     },
     {
@@ -52,21 +52,21 @@ const prodentsServices = [
         num: "08",
         title: "Training, Development and Mentoring",
         icon: "users",
-        desc: "Skill-building programmes and one-to-one corporate mentoring that grow capability from the shop floor to leadership..",
+        desc: "Skill-building programmes and one-to-one corporate mentoring that grow capability from the shop floor to leadership.",
         href: "hr-organisational.html"
     },
     {
         num: "09",
         title: "Project Management",
         icon: "landmark",
-        desc: "Planning, execution and tracking of business initiatives so they are delivered on time and within scope..",
+        desc: "Planning, execution and tracking of business initiatives so they are delivered on time and within scope.",
         href: "financial-advisory.html"
     },
     {
         num: "10",
         title: "Academic Guidance",
         icon: "graduation-cap",
-        desc: "Guidance for students and institutions on projects, case studies and industry exposure that connect learning to real business..",
+        desc: "Guidance for students and institutions on projects, case studies and industry exposure that connect learning to real business.",
         href: "education-academic.html"
     }
 ];
