@@ -1,72 +1,72 @@
 const prodentsServices = [
     {
         num: "01",
-        title: "Business & Management Consulting",
+        title: "Organisational Analysis",
         icon: "briefcase",
-        desc: "Business planning, operational improvement and strategic decision support.",
+        desc: "A structured study of structure, roles, processes and gaps, giving leadership a clear picture of what to fix first.",
         href: "business-management.html"
     },
     {
         num: "02",
-        title: "Marketing & Brand Strategy",
+        title: "Market Research and Competitor Intelligence",
         icon: "megaphone",
-        desc: "Market positioning, brand development and customer-centred growth planning.",
+        desc: "Evidence-based market studies, competitor benchmarking and market intelligence to guide positioning, pricing and expansion..",
         href: "marketing-brand.html"
     },
     {
         num: "03",
-        title: "Research & Market Intelligence",
+        title: "Branding Strategy",
         icon: "search",
-        desc: "Market studies, research design and evidence-led business insights.",
+        desc: "Brand positioning, identity and messaging that make a business recognisable and trusted in its market.",
         href: "research-intelligence.html"
     },
     {
         num: "04",
-        title: "Startup & Entrepreneurship Advisory",
+        title: "Physical, Digital and Phygital Marketing",
         icon: "rocket",
-        desc: "Business model development, opportunity assessment and go-to-market planning.",
+        desc: "On-ground campaigns, performance-driven digital marketing and integrated phygital experiences that generate leads and grow sales..",
         href: "startup-advisory.html"
     },
     {
         num: "05",
-        title: "Training & Development",
+        title: "Financial Advisory",
         icon: "award",
-        desc: "Workshops, learning programmes and professional capability building.",
+        desc: "Practical guidance on costing, budgeting, cash flow and funding decisions for sound financial health.",
         href: "training-development.html"
     },
     {
         num: "06",
-        title: "Project Management Consulting",
+        title: "Technology and Digital Transformation",
         icon: "kanban",
-        desc: "Project planning, tracking, coordination and delivery improvement.",
+        desc: "Right-sized digital tools, MIS and process automation that modernise operations without overwhelming the team..",
         href: "project-management.html"
     },
     {
         num: "07",
-        title: "Technology & Digital Transformation",
+        title: "HR Strategy and Performance Management",
         icon: "cpu",
-        desc: "Digital opportunity mapping, process redesign and technology adoption planning.",
+        desc: "Workforce planning, role design, HR policies and fair appraisal systems that attract, reward and retain talent.",
         href: "technology-transformation.html"
     },
     {
         num: "08",
-        title: "HR & Organisational Consulting",
+        title: "Training, Development and Mentoring",
         icon: "users",
-        desc: "People processes, organisational effectiveness and talent development support.",
+        desc: "Skill-building programmes and one-to-one corporate mentoring that grow capability from the shop floor to leadership..",
         href: "hr-organisational.html"
     },
     {
         num: "09",
-        title: "Financial Advisory",
+        title: "Project Management",
         icon: "landmark",
-        desc: "Financial planning support, business analysis and performance insights, subject to applicable professional requirements.",
+        desc: "Planning, execution and tracking of business initiatives so they are delivered on time and within scope..",
         href: "financial-advisory.html"
     },
     {
         num: "10",
-        title: "Education & Academic Consulting",
+        title: "Academic Guidance",
         icon: "graduation-cap",
-        desc: "Academic projects, institutional development and research support.",
+        desc: "Guidance for students and institutions on projects, case studies and industry exposure that connect learning to real business..",
         href: "education-academic.html"
     }
 ];
