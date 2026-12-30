@@ -45,50 +45,55 @@
             </div>
 
             <!-- Right Column: Glowing Animated Infinity -->
-            <div class="lg:col-span-6 relative flex items-center justify-center">
-                <div class="relative w-full max-w-[540px] aspect-square flex items-center justify-center">
-                    <div class="relative w-[90%] aspect-[2/1] animate-breathe">
-                        <svg viewBox="0 0 600 300" class="w-full h-full overflow-visible">
-                            <defs>
-                                <linearGradient id="liquidGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-                                    <stop offset="0%" stop-color="#60a5fa">
-                                        <animate attributeName="stop-color" values="#60a5fa;#818cf8;#38bdf8;#60a5fa" dur="6s" repeatCount="indefinite" />
-                                    </stop>
-                                    <stop offset="100%" stop-color="#1e437a">
-                                        <animate attributeName="stop-color" values="#1e437a;#3b82f6;#0ea5e9;#1e437a" dur="6s" repeatCount="indefinite" />
-                                    </stop>
-                                </linearGradient>
-                                <filter id="softGlow">
-                                    <feGaussianBlur stdDeviation="12" result="blur" />
-                                    <feMerge>
-                                        <feMergeNode in="blur" />
-                                        <feMergeNode in="SourceGraphic" />
-                                    </feMerge>
-                                </filter>
-                            </defs>
-                            <path
-                                d="M300,150 C360,40 520,40 520,150 C520,260 360,260 300,150 C240,40 80,40 80,150 C80,260 240,260 300,150 Z"
-                                pathLength="1000"
-                                fill="none"
-                                stroke="url(#liquidGrad)"
-                                stroke-width="26"
-                                stroke-linecap="round"
-                                filter="url(#softGlow)"
-                            />
-                            <path
-                                d="M300,150 C360,40 520,40 520,150 C520,260 360,260 300,150 C240,40 80,40 80,150 C80,260 240,260 300,150 Z"
-                                pathLength="1000"
-                                fill="none"
-                                stroke="#e0f2fe"
-                                stroke-width="4"
-                                stroke-opacity="0.7"
-                                stroke-linecap="round"
-                                class="inf-shimmer"
-                            />
-                        </svg>
-                    </div>
-                </div>
-            </div>
+           <div class="lg:col-span-6 relative flex items-center justify-center">
+    <div class="relative w-full max-w-[540px] aspect-square flex items-center justify-center">
+        <div class="relative w-full max-w-[500px] aspect-[8/3] animate-breathe">
+            <svg id="infinitySvg" viewBox="0 0 640 240" class="w-full h-full overflow-visible">
+                <defs>
+                    <linearGradient id="infRibbon" x1="0%" y1="0%" x2="100%" y2="0%">
+                        <stop offset="0%" stop-color="#1d4ed8" stop-opacity="0.25" />
+                        <stop offset="50%" stop-color="#60a5fa" stop-opacity="0.65" />
+                        <stop offset="100%" stop-color="#1d4ed8" stop-opacity="0.25" />
+                    </linearGradient>
+                    <filter id="infGlow" x="-30%" y="-40%" width="160%" height="180%">
+                        <feGaussianBlur stdDeviation="10" result="blur" />
+                        <feMerge>
+                            <feMergeNode in="blur" />
+                            <feMergeNode in="SourceGraphic" />
+                        </feMerge>
+                    </filter>
+                </defs>
+
+                <!-- Ghosted guide (keeps it from looking like glasses) -->
+                <path id="infTrack" fill="none" stroke="url(#infRibbon)" stroke-width="5" stroke-linecap="round" opacity="0.45" />
+
+                <!-- Moving energy comet -->
+                <path id="infComet" fill="none" stroke="#93c5fd" stroke-width="9" stroke-linecap="round" filter="url(#infGlow)" class="inf-comet" />
+                <path id="infCore" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" class="inf-comet" />
+            </svg>
+        </div>
+    </div>
+</div>
+
+<script>
+(() => {
+    const steps = 240;
+    const cx = 320, cy = 120, rx = 255, ry = 92;
+    let d = "";
+    for (let i = 0; i <= steps; i++) {
+        const t = (i / steps) * Math.PI * 2;
+        const denom = 1 + Math.sin(t) ** 2;
+        const x = cx + (rx * Math.cos(t)) / denom;
+        const y = cy + (ry * Math.sin(t) * Math.cos(t)) / denom;
+        d += (i === 0 ? "M" : "L") + x.toFixed(1) + "," + y.toFixed(1);
+    }
+    d += " Z";
+    ["infTrack", "infComet", "infCore"].forEach((id) => {
+        const el = document.getElementById(id);
+        if (el) el.setAttribute("d", d);
+    });
+})();
+</script>
 
         </div>
     </div>
