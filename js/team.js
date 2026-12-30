@@ -33,7 +33,7 @@ const prodentsTeam = [
         role: "Co-Founder & Head (Business Development)",
         // specialty: "Technology Transformation & Delivery",
         bio: "Specializes in workflow re-engineering, enterprise digital adoption roadmaps, and high-stakes programme governance.",
-        photo: "images/team-3.jpg",
+        photo: "images/sanoob.jpeg",
         initials: "RK",
         socials: {
             linkedin: "https://linkedin.com",
@@ -47,7 +47,7 @@ const prodentsTeam = [
         role: "Co-Founder & Head (Finance & Administration)",
         // specialty: "Market Positioning & Venture Advisory",
         bio: "Advises scaling enterprises and founders on category positioning, customer-centred growth, and institutional readiness.",
-        photo: "images/team-4.jpg",
+        photo: "images/febin.jpeg",
         initials: "FT",
         socials: {
             linkedin: "https://www.linkedin.com/in/febin-tharakan-71010520b",
