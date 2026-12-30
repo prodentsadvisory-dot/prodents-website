@@ -1,11 +1,10 @@
-@keyframes dashFlow {
+@keyframes infBeam {
     from { stroke-dashoffset: 0; }
     to { stroke-dashoffset: -1000; }
 }
-
-.inf-shimmer {
-    stroke-dasharray: 160 840;
-    animation: dashFlow 3.2s linear infinite;
+.inf-comet {
+    stroke-dasharray: 140 860;
+    animation: infBeam 3.4s linear infinite;
 }
 
 .hero-navy-bg {
