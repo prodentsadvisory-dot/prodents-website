@@ -1,14 +1,4 @@
-.inf-echo {
-  stroke-dasharray: 35 65;
-  animation: infEcho 3.6s ease-in-out infinite;
-}
-.e1 { opacity: 0.35; animation-delay: 0s; }
-.e2 { opacity: 0.75; animation-delay: -0.6s; }
-.e3 { opacity: 0.95; animation-delay: -1.2s; }
 
-@keyframes infEcho {
-  to { stroke-dashoffset: -100; }
-}
 
 .hero-navy-bg {
     background-color: #060f1e;
