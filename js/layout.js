@@ -39,7 +39,7 @@ tailwind.config = {
 
 // 3. All 10 Advisory Practices for Mega-Menu & Active Route Detection
 const navPractices = [
-    { num: '01', title: 'Business & Management Consulting', short: 'Business & Management', icon: 'briefcase', desc: 'Business planning, operational improvement and strategic decision support.', href: 'business-management.html' },
+    { num: '01', title: 'Business & Management Consulting', short: 'Business & Management', icon: 'briefcase', desc: 'Business planning, operational improvement and strategic decision support.'},
     { num: '02', title: 'Marketing & Brand Strategy', short: 'Marketing & Brand', icon: 'megaphone', desc: 'Market positioning, brand development and customer-centred growth planning.', href: 'marketing-brand.html' },
     { num: '03', title: 'Research & Market Intelligence', short: 'Research & Intelligence', icon: 'search', desc: 'Market studies, research design and evidence-led business insights.', href: 'research-intelligence.html' },
     { num: '04', title: 'Startup & Entrepreneurship Advisory', short: 'Startup & Entrepreneurship', icon: 'rocket', desc: 'Business model development, opportunity assessment and go-to-market planning.', href: 'startup-advisory.html' },
