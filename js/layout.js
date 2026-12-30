@@ -208,7 +208,7 @@ document.addEventListener('DOMContentLoaded', () => {
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex items-center justify-between h-20">
                 <a href="index.html" class="flex items-center gap-3 font-display font-extrabold text-2xl tracking-wide text-white">
-                    <img src="images/logo.png" alt="Prodents Logo" class="h-9 w-auto object-contain">
+                    <img src="images/logo-tran.png" alt="Prodents Logo" class="h-9 w-auto object-contain">
                   
                   </a>
                 <nav class="hidden md:flex items-center gap-8 ml-auto">
@@ -248,7 +248,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 <!-- Left Brand Column -->
                 <div class="lg:col-span-4 space-y-5">
                   <a href="index.html" class="flex items-center gap-3 font-display font-extrabold text-2xl tracking-wide text-white">
-                    <img src="images/logo.png" alt="Prodents Logo" class="h-9 w-auto object-contain">
+                    <img src="images/logo-tran.png" alt="Prodents Logo" class="h-9 w-auto object-contain">
                   
                   </a>
                     <p class="text-sm text-slate-400 leading-relaxed max-w-sm">Data-driven strategic advisory for global enterprises, private equity leaders, and executive boards navigating complex market transformations.</p>
