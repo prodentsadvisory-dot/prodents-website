@@ -81,7 +81,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // 1. Render all 10 clickable service cards
     gridContainer.innerHTML = prodentsServices.map((service, idx) => `
-        <a href="${service.href}" 
+        <a 
            data-index="${idx}"
            class="service-card group block rounded-3xl bg-slate-50 hover:bg-[#0a1930] border border-slate-200/90 hover:border-[#60a5fa]/35 p-6 flex flex-col justify-between shadow-md">
             
