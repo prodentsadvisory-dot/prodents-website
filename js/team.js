@@ -18,7 +18,7 @@ const prodentsTeam = [
         name: "Anija Ann Koshy",
         role: "Co-founder &  Head (Operations)",
         // specialty: "Business Analytics",
-        bio: "Blends management strategy with technical precision to help growing enterprises make faster, evidence-backed decisions.",
+        bio: "A business and technology professional with a background in engineering and business management, bringing expertise in business analysis, operations management, digital transformation, and strategic project execution.",
         photo: "images/anija.jpeg",
         initials: "AK",
         socials: {
@@ -32,7 +32,7 @@ const prodentsTeam = [
         name: "Sanoob Sajeer",
         role: "Co-Founder & Head (Business Development)",
         // specialty: "Technology Transformation & Delivery",
-        bio: "Specializes in workflow re-engineering, enterprise digital adoption roadmaps, and high-stakes programme governance.",
+        bio: "A strategic business development professional with expertise in market expansion, client relationship management, strategic partnerships, and identifying growth opportunities to drive organisational success.",
         photo: "images/sanoob.jpeg",
         initials: "RK",
         socials: {
@@ -46,7 +46,7 @@ const prodentsTeam = [
         name: "Febin Tharakan",
         role: "Co-Founder & Head (Finance & Administration)",
         // specialty: "Market Positioning & Venture Advisory",
-        bio: "Advises scaling enterprises and founders on category positioning, customer-centred growth, and institutional readiness.",
+        bio: "An operations and human resources professional with expertise in workforce management, financial administration, resource planning, and process optimisation, driving organisational efficiency and sustainable growth.",
         photo: "images/febin.jpeg",
         initials: "FT",
         socials: {
