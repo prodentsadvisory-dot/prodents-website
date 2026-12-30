@@ -1,14 +1,4 @@
-.inf-ticker {
-  stroke-dasharray: 8 6 18 6;
-  animation: infTicker 4s linear infinite;
-  filter: drop-shadow(0 0 14px rgba(96, 165, 250, 0.5));
-}
 
-@keyframes infTicker {
-  to {
-    stroke-dashoffset: -100;
-  }
-}
 .hero-navy-bg {
     background-color: #060f1e;
     background-image: 
